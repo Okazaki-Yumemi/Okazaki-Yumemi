@@ -52,4 +52,3 @@ I hope to pursue a **PhD in computer science**, focusing on systems and computer
 ---
 
 *The handle is a little nod to Yumemi Okazaki (岡崎夢美).*  
-*Built with plain Markdown so the important parts don't disappear when a third-party image service goes down.*
