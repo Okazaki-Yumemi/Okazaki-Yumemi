@@ -1,183 +1,55 @@
 <!--
-  GitHub Profile README
-  Repository: Okazaki-Yumemi/Okazaki-Yumemi
+  Erwin Liu's GitHub profile.
+  Intentionally image-free: no external badges, dynamic SVG APIs, or counters.
 -->
 
-<div align="center">
+# Hi, I'm Erwin Liu 👋
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0D1117,50:2563EB,100:7C3AED&text=Erwin%20Liu&fontColor=FFFFFF&fontSize=44&fontAlignY=36&desc=Computer%20Systems%20%7C%20Architecture%20%7C%20LLM%20Inference&descAlignY=60&animation=fadeIn"
-  alt="header"
-/>
+**Computer Science undergraduate at Shanghai Jiao Tong University (SJTU)**  
+**Computer Systems · Computer Architecture · Efficient LLM Inference**
 
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Erwin+Liu;Computer+Science+Student;Interested+in+Computer+Systems+and+Architecture;Exploring+LLM+Inference"
-    alt="Typing SVG"
-  />
-</a>
+I am interested in the boundary where **LLM algorithms meet real systems and hardware**. I like understanding *why* an optimization works (or unexpectedly fails), from numerical behavior and memory traffic to runtime scheduling and GPU execution.
 
-<br/>
+I transitioned from clinical medicine into computer science, and I am now working toward research in **systems, architecture, and efficient machine learning**.
 
-<img src="https://komarev.com/ghpvc/?username=Okazaki-Yumemi&label=Profile%20Views&color=3b82f6&style=flat" alt="profile views" />
-<img src="https://img.shields.io/github/followers/Okazaki-Yumemi?label=Followers&style=flat&color=8b5cf6" alt="followers" />
-<img src="https://img.shields.io/github/stars/Okazaki-Yumemi?label=Stars&style=flat&color=facc15" alt="stars" />
+## 🔬 Research interests
 
-</div>
+- **LLM inference & speculative decoding** — draft–target interactions, acceptance behavior, correctness, and end-to-end performance.
+- **Mixture-of-Experts (MoE) systems** — expert offloading, caching and prefetching, memory placement, and CPU–GPU coordination.
+- **GPU & memory systems** — KV-cache management, runtime/kernel performance, scheduling, profiling, and numerical–performance interactions.
+- **Efficient on-device inference** — ultra-low-bit MoE quantization, compression-aware execution, and hardware–software co-design for mobile NPUs.
 
----
+My current questions often come down to a common theme: **How do we turn an algorithmic improvement into a reliable, measurable systems-level speedup?**
 
-## About me
+## 🧩 Selected public work
 
-```txt
-Name        : Erwin Liu
-Role        : Computer Science Student
-Interests   : Computer systems, architecture, LLM inference
-Currently   : Learning, building, debugging, and documenting
-Email       : lpr2333@sjtu.edu.cn
-```
+These are public learning and engineering repositories. Some ongoing research prototypes are not public.
 
-- Interested in **computer systems**, **computer architecture**, and **LLM inference**
-- Writing code mainly in **C / C++ / Python / Java**
-- Learning how software interacts with hardware, memory, compilers, runtimes, and performance bottlenecks
-- Keeping notes on learning, debugging, and engineering practice
+| Repository | What you'll find |
+| --- | --- |
+| [CS336](https://github.com/Okazaki-Yumemi/CS336) | My notes, implementations, and experiments from Stanford's *Language Modeling from Scratch* course. |
+| [PKU-Ai-Infra](https://github.com/Okazaki-Yumemi/PKU-Ai-Infra) | Hands-on AI infrastructure work: CUDA, Triton, TileLang, GPU kernels, profiling, and optimization. |
+| [CUDA Programming Guide — Chinese](https://github.com/Okazaki-Yumemi/CUDA_PROGRAMMING_GUIDE_simplified-Chinese) | An unofficial Simplified Chinese translation and visual companion to NVIDIA's CUDA Programming Guide. |
+| [MyRustLearningRoute](https://github.com/Okazaki-Yumemi/MyRustLearningRoute) | Rust programming exercises and notes as I continue learning systems programming. |
 
----
+## 🛠️ Technical background
 
-## Tech stack
+**Languages:** C · C++ · Python · Rust · Java  
+**Systems & tools:** Linux · Git · CUDA · Triton · TileLang · CMake · Bash  
+**Topics I keep returning to:** GPU architecture, memory hierarchies, inference runtimes, performance measurement, and numerical correctness.
 
-<div align="center">
+My self-directed study has included Berkeley **CS61A / CS61B / CS61C**, **CSAPP**, Stanford **CS336**, and practical AI infrastructure coursework.
 
-### Languages
+## 🎯 Looking ahead
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" alt="languages" />
+I hope to pursue a **PhD in computer science**, focusing on systems and computer architecture. I am especially interested in research that combines rigorous systems thinking with practical improvements in how large models run.
 
-### Tools
+## 📫 Contact
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,cmake,bash&theme=dark" alt="tools" />
-
-</div>
+- **Email:** [lpr2333@sjtu.edu.cn](mailto:lpr2333@sjtu.edu.cn)
+- **GitHub:** [@Okazaki-Yumemi](https://github.com/Okazaki-Yumemi)
 
 ---
 
-## GitHub stats
-
-<div align="center">
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api?username=Okazaki-Yumemi&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9"
-  alt="GitHub stats"
-/>
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Okazaki-Yumemi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
-  alt="Top languages"
-/>
-
-</div>
-
-> Note: Top languages only reflects code volume in public repositories. It does not measure actual skill level.
-
----
-
-## Contribution streak
-
-<div align="center">
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com?user=Okazaki-Yumemi&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=F97316&currStreakLabel=58A6FF"
-  alt="GitHub streak"
-/>
-
-</div>
-
----
-
-## Activity graph
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Okazaki-Yumemi&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=8B5CF6&point=FFFFFF"
-  alt="activity graph"
-/>
-
-</div>
-
----
-
-## Featured work
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Computer Systems</h3>
-      <p>Notes, experiments, and projects related to memory, performance, debugging, and low-level programming.</p>
-    </td>
-    <td width="50%">
-      <h3>Architecture</h3>
-      <p>Learning materials and experiments about hardware/software interaction, pipelines, caches, and performance analysis.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>LLM Inference</h3>
-      <p>Exploration of inference systems, runtime optimization, model serving, and efficient deployment.</p>
-    </td>
-    <td width="50%">
-      <h3>Engineering Notes</h3>
-      <p>Debugging records, course notes, reading notes, and small tools built during learning.</p>
-    </td>
-  </tr>
-</table>
-
-<!--
-  Later, when you have public repositories you want to showcase,
-  replace the text-only cards above with real project links like this:
-
-  <a href="https://github.com/Okazaki-Yumemi/REPOSITORY_NAME">
-    <b>REPOSITORY_NAME</b>
-  </a>
-  <br/>
-  Short description of the project.
--->
-
----
-
-## Current focus
-
-```txt
-LLM Inference        ███████████████░░░░░  75%
-Architecture         ████████████░░░░░░░░  60%
-Computer Systems     ███████████░░░░░░░░░  55%
-Software Engineering ██████████░░░░░░░░░░  50%
-```
-
----
-
-## Contact
-
-<div align="center">
-
-<a href="mailto:lpr2333@sjtu.edu.cn">
-  <img src="https://img.shields.io/badge/Email-lpr2333%40sjtu.edu.cn-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-</a>
-
-<a href="https://github.com/Okazaki-Yumemi">
-  <img src="https://img.shields.io/badge/GitHub-Okazaki--Yumemi-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,50:2563EB,100:0D1117&section=footer"
-  alt="footer"
-/>
-
-</div>
+*The handle is a little nod to Yumemi Okazaki (岡崎夢美).*  
+*Built with plain Markdown so the important parts don't disappear when a third-party image service goes down.*
