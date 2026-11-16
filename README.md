@@ -1,54 +1,33 @@
-<!--
-  Erwin Liu's GitHub profile.
-  Intentionally image-free: no external badges, dynamic SVG APIs, or counters.
--->
+# Peirui Liu (Erwin Liu) · 刘培锐
 
-# Hi, I'm Erwin Liu 👋
+I'm a computer science undergraduate at Shanghai Jiao Tong University (SJTU) and an undergraduate research assistant at the Sustainable Architecture and Intelligence Laboratory (SAIL). I came to computer science from clinical medicine. My interests are computer systems, computer architecture, and efficient LLM inference.
 
-**Computer Science undergraduate at Shanghai Jiao Tong University (SJTU)**  
-**Computer Systems · Computer Architecture · Efficient LLM Inference**
+[Research homepage](https://okazaki-yumemi.github.io/research/) · [Blog](https://okazaki-yumemi.github.io/) · [Email](mailto:lpr2333@sjtu.edu.cn)
 
-I am interested in the boundary where **LLM algorithms meet real systems and hardware**. I like understanding *why* an optimization works (or unexpectedly fails), from numerical behavior and memory traffic to runtime scheduling and GPU execution.
+## What I'm working on
 
-I transitioned from clinical medicine into computer science, and I am now working toward research in **systems, architecture, and efficient machine learning**.
+- **Speculative decoding and MoE serving.** I study how expert placement, caching, and offloading interact with speculative decoding, with a focus on numerical behavior, correctness, and end-to-end performance.
+- **GPU memory and inference runtimes.** I'm exploring how CUDA Graphs and the KV cache compete for memory, and how that trade-off affects concurrency and serving performance under a fixed GPU memory budget.
+- **Low-bit MoE for on-device inference.** I'm exploring how far expert weights can be compressed while preserving model behavior, and how the weight representation affects memory traffic and execution on edge hardware.
 
-## 🔬 Research interests
+I have a manuscript on LLM inference systems under review. I write about papers and coursework on my blog, including [notes on MoEQuant](https://okazaki-yumemi.github.io/note-20261113-be9192dc.html).
 
-- **LLM inference & speculative decoding** — draft–target interactions, acceptance behavior, correctness, and end-to-end performance.
-- **Mixture-of-Experts (MoE) systems** — expert offloading, caching and prefetching, memory placement, and CPU–GPU coordination.
-- **GPU & memory systems** — KV-cache management, runtime/kernel performance, scheduling, profiling, and numerical–performance interactions.
-- **Efficient on-device inference** — ultra-low-bit MoE quantization, compression-aware execution, and hardware–software co-design for mobile NPUs.
+## Selected public work
 
-My current questions often come down to a common theme: **How do we turn an algorithmic improvement into a reliable, measurable systems-level speedup?**
-
-## 🧩 Selected public work
-
-These are public learning and engineering repositories. Some ongoing research prototypes are not public.
-
-| Repository | What you'll find |
+| Project | What's in it |
 | --- | --- |
-| [CS336](https://github.com/Okazaki-Yumemi/CS336) | My notes, implementations, and experiments from Stanford's *Language Modeling from Scratch* course. |
-| [PKU-Ai-Infra](https://github.com/Okazaki-Yumemi/PKU-Ai-Infra) | Hands-on AI infrastructure work: CUDA, Triton, TileLang, GPU kernels, profiling, and optimization. |
-| [CUDA Programming Guide — Chinese](https://github.com/Okazaki-Yumemi/CUDA_PROGRAMMING_GUIDE_simplified-Chinese) | An unofficial Simplified Chinese translation and visual companion to NVIDIA's CUDA Programming Guide. |
-| [MyRustLearningRoute](https://github.com/Okazaki-Yumemi/MyRustLearningRoute) | Rust programming exercises and notes as I continue learning systems programming. |
+| [CS336](https://github.com/Okazaki-Yumemi/CS336) | Self-study implementations and notes for Stanford's *Language Modeling from Scratch*. |
+| [PKU-Ai-Infra](https://github.com/Okazaki-Yumemi/PKU-Ai-Infra) | GPU kernel exercises and profiling work with CUDA, Triton, and TileLang. |
+| [CUDA Programming Guide in Simplified Chinese](https://github.com/Okazaki-Yumemi/CUDA_PROGRAMMING_GUIDE_simplified-Chinese) | An unofficial translation and visual companion to NVIDIA's guide. |
+| [WeKnora #4977](https://github.com/Tencent/WeKnora/pull/4977) | Merged contribution supporting OIDC and frontend navigation for deployments under a URL subpath. |
+| [MyRustLearningRoute](https://github.com/Okazaki-Yumemi/MyRustLearningRoute) | Exercises and notes from learning Rust for systems programming. |
 
-## 🛠️ Technical background
+## Technical background
 
-**Languages:** C · C++ · Python · Rust · Java  
-**Systems & tools:** Linux · Git · CUDA · Triton · TileLang · CMake · Bash  
-**Topics I keep returning to:** GPU architecture, memory hierarchies, inference runtimes, performance measurement, and numerical correctness.
+- **Programming** · C, C++, Python, and Java. Currently learning Rust.
+- **GPU and ML systems** · CUDA, PyTorch, Triton, TileLang, and vLLM.
+- **Systems tools** · Linux, Bash, Git, and CMake.
 
-My self-directed study has included Berkeley **CS61A / CS61B / CS61C**, **CSAPP**, Stanford **CS336**, and practical AI infrastructure coursework.
+My self-study includes Berkeley CS61A/B/C, CSAPP, Stanford CS336, and hands-on AI infrastructure coursework. I hope to pursue a PhD in computer systems and computer architecture.
 
-## 🎯 Looking ahead
-
-I hope to pursue a **PhD in computer science**, focusing on systems and computer architecture. I am especially interested in research that combines rigorous systems thinking with practical improvements in how large models run.
-
-## 📫 Contact
-
-- **Email:** [lpr2333@sjtu.edu.cn](mailto:lpr2333@sjtu.edu.cn)
-- **GitHub:** [@Okazaki-Yumemi](https://github.com/Okazaki-Yumemi)
-
----
-
-*The handle is a little nod to Yumemi Okazaki (岡崎夢美).*  
+*My GitHub handle is a nod to Yumemi Okazaki (岡崎夢美).*
