@@ -1,4 +1,4 @@
-# Peirui Liu (Erwin Liu) · 刘培锐
+# Peirui Liu (Erwin Liu) 
 
 I'm a computer science undergraduate at Shanghai Jiao Tong University (SJTU) and an undergraduate research assistant at the Sustainable Architecture and Intelligence Laboratory (SAIL). I came to computer science from clinical medicine. My interests are computer systems, computer architecture, and efficient LLM inference.
 
